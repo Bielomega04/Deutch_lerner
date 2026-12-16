@@ -1,0 +1,97 @@
+{
+  "Menjar i beure": {
+    "pastís": "der Kuchen",
+    "pera": "die Birne",
+    "llimona": "die Zitrone",
+    "panet": "das Brötchen",
+    "platan": "die banane",
+    "ou": "das Ei",
+    "taronja": "die Orange",
+    "poma": "der Apfel",
+    "enciam": "der Salad",
+    "mantega": "dei Butter",
+    "farina": "das Mehl",
+    "mel": "der Honig",
+    "llet": "die Milch",
+    "tortita": "der Pfannkuchen",
+    "Xocolate": "die Schokolade",
+    "Beguda": "das Getränk",
+    "Menjar": "das Essen",
+    "Coliflor": "der Blumenkohl",
+    "Sardina": "die Sardelle",
+    "Beguda preferida": "Lieblingsgetränk",
+    "Menjar preferit": "Lieblingsessen",
+    "Esmorzar": "Frünstück",
+    "Gana": "der Hunger",
+    "Sed": "der Durst"
+  },
+  "Die familie": {
+    "germans": "die Geschwister",
+    "germana": "die Schwester",
+    "germanes": "die Schwestern"
+  },
+  "Unitats de mesura": {
+    "Botella": "die Flasche",
+    "Paquet": "die Packung",
+    "Rajola (xocolata)": "die Tafel",
+    "Llauna": "die Dose",
+    "Mitj kilo": "das Pfund",
+    "Tarrina": "das Becher"
+  },
+  "Altres": {
+    "Diners": "das Gelt"
+  },
+  "Verbs": {
+    "Voldre": "möchte",
+    "Menjar": "essen",
+    "Beure": "trinken",
+    "Apendre": "lernen",
+    "Estudiar (a nivell universitari)": "studieren",
+    "Agradar": "magen",
+    "Coneixer-se": "kennen"
+  },
+  "Objectes del habitatge": {
+    "Cuina": "die Küchen",
+    "Habitació": "die Zimmer",
+    "Taula": "der Tisch",
+    "Lavabo": "das Bad",
+    "Balcó": "der Balkon",
+    "Passadis": "der Flur",
+    "Dormitori": "das Shlafzimmer",
+    "Habitació infantil": "das kinderzimmer",
+    "Despatch": "das Arbaitszimmer",
+    "Sala d'estar": "das Wohnzimmer",
+    "Apartament/pis": "die Wohnung",
+    "Pis d'estudiants": "das StudentenWohnheim",
+    "Casa de pagés": "das Bauernhaus",
+    "Casa adosada": "das Reihenhaus",
+    "Bloc de pisos": "das Hochhaus",
+    "Àtic": "die Dachwohnung"
+  },
+  "Adjectius": {
+    "Gran": "gross",
+    "Antic": "alt",
+    "Nou": "neu",
+    "Petit": "klein",
+    "Iluminat": "hell",
+    "Fosc": "dunkel",
+    "Car": "teuer",
+    "Barat": "billig",
+    "Bonic/a": "schön",
+    "Lleig": "hässlich",
+    "Ample": "breit",
+    "Estret": "schmal",
+    "Calida": "warm",
+    "Freda": "kalt",
+    "Alt (objecte)": "hoch",
+    "Baix(objecte)": "niedrig",
+    "Mondern": "modern",
+    "Anticuada": "unmodern"
+  },
+  "Adverbis": {
+    "Molt (Intensitat)": "sehn",
+    "Molt (Quantitat)": "viel",
+    "Aquí": "hier",
+    "Allà": "dort"
+  }
+}
