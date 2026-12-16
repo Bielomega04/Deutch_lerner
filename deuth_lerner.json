@@ -21,7 +21,6 @@
     "Sardina": "die Sardelle",
     "Beguda preferida": "Lieblingsgetränk",
     "Menjar preferit": "Lieblingsessen",
-    "Esmorzar": "Frünstück",
     "Gana": "der Hunger",
     "Sed": "der Durst"
   },
@@ -39,16 +38,26 @@
     "Tarrina": "das Becher"
   },
   "Altres": {
+    "Cada dia": "jeden tag",
     "Diners": "das Gelt"
   },
   "Verbs": {
+    "Fer": "machen",
     "Voldre": "möchte",
     "Menjar": "essen",
     "Beure": "trinken",
     "Apendre": "lernen",
     "Estudiar (a nivell universitari)": "studieren",
     "Agradar": "magen",
-    "Coneixer-se": "kennen"
+    "Coneixer-se": "kennen",
+    "Cuinar": "kochen",
+    "Esmorzar": "frünstück",
+    "Veure (IRREGULAR)": "sehen"
+  },
+  "Verbs separables": {
+    "Llevar-se": "aufstehen",
+    "Ordenar": "aufräumen",
+    "Comprar": "einkaufen"
   },
   "Objectes del habitatge": {
     "Cuina": "die Küchen",
@@ -93,5 +102,18 @@
     "Molt (Quantitat)": "viel",
     "Aquí": "hier",
     "Allà": "dort"
+  },
+  "Colors": {
+    "Roig": "rot",
+    "Blau": "blau",
+    "Groc": "gelb",
+    "Verd": "grün",
+    "Taronja": "orange",
+    "Rosa": "rosa",
+    "Lila": "lila",
+    "Marró": "braun",
+    "Negre": "schwarz",
+    "Blanc": "weiß",
+    "Gris": "grau"
   }
 }
